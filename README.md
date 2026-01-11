@@ -1,37 +1,35 @@
+# Monolith E-Commerce Backend
 
-# Monolith E-Commerce Backend (Spring Boot)
-
-A monolithic e-commerce backend built with **Java + Spring Boot**.  
-Includes a clean layered structure, DTO mapping, validation, global exception handling, and paginated REST endpoints.
+Simple monolithic e-commerce backend built with Spring Boot.
 
 ---
 
-## ✨ Features
-
-- ✅ Products CRUD (create, get by id, update, delete)
-- ✅ Categories CRUD (create, list, etc.)
-- ✅ Pagination + sorting for listing endpoints
-- ✅ DTO layer (no direct entity exposure)
-- ✅ Validation (Bean Validation) with readable error responses
-- ✅ Global Exception Handling (standard error format)
-- ✅ PostgreSQL + Spring Data JPA (Hibernate)
-
-> 🔒 **Security is not implemented yet** (planned as next milestone).
+## Features
+- Product CRUD
+- Category CRUD
+- Pagination and sorting
+- DTO usage
+- Validation
+- Global exception handling
+- PostgreSQL database
 
 ---
 
-## 🧰 Tech Stack
-
+## Tech Stack
 - Java
 - Spring Boot
-- Spring Web
-- Spring Data JPA (Hibernate)
+- Spring Data JPA
 - PostgreSQL
 - Lombok
-- Bean Validation (Jakarta Validation)
-- Postman (for API testing)
+- Maven
 
 ---
 
-## 📁 Project Structure (Simplified)
+## Run Project
 
+1. Create PostgreSQL database
+2. Update `application.properties`
+3. Run:
+
+```bash
+mvn spring-boot:run
